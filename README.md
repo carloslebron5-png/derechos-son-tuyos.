@@ -1,0 +1,2 @@
+# Derechos. Son tuyos. Defiéndelos.
+Prototipo académico para jóvenes adultos. Sube todos los archivos a un repositorio GitHub y en https://share.streamlit.io selecciona el repositorio, rama main y app.py. El HTML también funciona en un navegador local. Fuente: https://espaciosabiertos.org/derecho-a-tener-derechos-2/ . Ilustraciones SVG y código asistidos por IA. No es una aplicación oficial. Pendiente: logotipos y tipografía originales, teléfonos, comprobar reproducción externa y permisos. 
